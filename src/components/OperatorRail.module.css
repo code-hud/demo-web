@@ -1,0 +1,186 @@
+.rail {
+  position: sticky;
+  top: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.panel {
+  background: linear-gradient(180deg, var(--panel-2), var(--panel));
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 18px;
+}
+
+.opHead {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.lvlBadge {
+  position: relative;
+  width: 50px;
+  height: 50px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at 30% 24%, rgba(15, 232, 211, 0.3), rgba(15, 232, 211, 0.04));
+  border: 1px solid rgba(15, 232, 211, 0.4);
+  font-weight: 800;
+  font-size: 20px;
+  color: var(--acc);
+}
+
+.lvlBadge small {
+  position: absolute;
+  top: 5px;
+  left: 7px;
+  font-family: var(--mono);
+  font-size: 8px;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.opName {
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.opRank {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--acc);
+  letter-spacing: 0.03em;
+  margin-top: 3px;
+}
+
+.xpLabel {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--muted);
+  letter-spacing: 0.04em;
+  margin: 16px 0 7px;
+}
+
+.xpTrack {
+  height: 8px;
+  border-radius: 999px;
+  background: #0b0b0d;
+  border: 1px solid var(--line-2);
+  overflow: hidden;
+}
+
+.xpFill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--acc-deep), var(--acc));
+  box-shadow: 0 0 12px rgba(15, 232, 211, 0.45);
+}
+
+.xpNote {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 9px;
+}
+
+.xpNote b {
+  color: var(--ink);
+}
+
+.label {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--faint);
+  margin: 0 0 12px;
+}
+
+.ladder {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ladder li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--muted);
+  padding: 6px 8px;
+  border-radius: 8px;
+}
+
+.lv {
+  font-family: var(--mono);
+  font-size: 10px;
+  color: var(--faint);
+  width: 18px;
+}
+
+.pip {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--line-3);
+  flex: none;
+}
+
+.now {
+  color: var(--ink) !important;
+  background: var(--acc-dim);
+}
+
+.now .pip {
+  background: var(--acc) !important;
+  box-shadow: 0 0 9px rgba(15, 232, 211, 0.7);
+}
+
+.now .lv {
+  color: var(--acc) !important;
+}
+
+.stats {
+  display: flex;
+  gap: 8px;
+}
+
+.stat {
+  flex: 1;
+  text-align: center;
+}
+
+.n {
+  font-family: var(--mono);
+  font-size: 22px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.l {
+  font-size: 11px;
+  color: var(--faint);
+  margin-top: 2px;
+}
+
+@media (max-width: 860px) {
+  .rail {
+    position: static;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .panel {
+    flex: 1;
+    min-width: 240px;
+  }
+}
